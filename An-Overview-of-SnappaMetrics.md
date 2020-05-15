@@ -33,7 +33,7 @@ Given these possible outcomes, we have a number of measures of player performanc
 
 ## Paddles
 
-Paddles, put simply, are a joke which we took too far because it produced some of the most exciting moments of the game. A paddle occurs when the defending team returns a successful throw by *"paddling"* the die with their hand.  In order to be a successful paddle, the die must land on their opponents' side. 
+Paddles, put simply, are a joke which we took too far because it produced some of the most exciting moments of the game. A paddle occurs when the defending team returns a successful throw by *"paddling"* the die with their hand.  In order to be a successful paddle, the die must land on their opponents' side. Of course, a successful paddle could also be paddled back by the Offensive team. Here you can see the recursive possibilities.
 
 > "You miss 100% of the shots you don’t paddle." — Peter the Paddler
 
